@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>portfoliongohongquan</title>
+<meta name="claude:search" content="Portfolio kỹ thuật số cá nhân của Ngô Hồng Quân, sinh viên ngành Lịch sử. Gồm ba trang: giới thiệu bản thân, các dự án bài tập môn công nghệ số và trí tuệ nhân tạo, và trang tổng kết. Giao diện tối giản, tông xanh ngọc pastel.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2FAF7;--surface:#FFFFFF;--ink:#1D3835;--muted:#4F6B64;--line:#D3E8E2;--jade:#8FD3C1;--soft:#DDF2EC;--deep:#2A7A6B;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1D1B;--surface:#162826;--ink:#E3F2EE;--muted:#9BB9B2;--line:#27413D;--jade:#4FA593;--soft:#1B3733;--deep:#7FD1BF;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F1D1B;--surface:#162826;--ink:#E3F2EE;--muted:#9BB9B2;--line:#27413D;--jade:#4FA593;--soft:#1B3733;--deep:#7FD1BF;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--deep);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--deep);outline-offset:3px;border-radius:4px}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+header.top{border-bottom:1px solid var(--line);background:var(--bg)}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:14px;padding-bottom:14px}
+.brand{font-weight:600;letter-spacing:.2px}
+nav{display:flex;gap:4px}
+nav a{padding:6px 16px;border-radius:999px;text-decoration:none;color:var(--muted);font-weight:500;font-size:15px}
+nav a[aria-current="page"]{background:var(--soft);color:var(--deep)}
+nav a:hover{color:var(--deep)}
+main{padding-bottom:72px}
+.hero{background:var(--soft);border-bottom:1px solid var(--line);padding:64px 0 48px;margin-bottom:48px}
+.hero h1{font-weight:300;font-size:clamp(2.4rem,7vw,4rem);line-height:1.1;margin:0 0 16px;letter-spacing:-.5px}
+.hero p{margin:0;max-width:60ch;color:var(--muted)}
+h2{font-weight:600;font-size:1.35rem;margin:48px 0 14px}
+h2:first-child{margin-top:0}
+h3{font-weight:600;font-size:1.05rem;margin:0 0 6px}
+p{margin:0 0 14px;max-width:68ch}
+ul{margin:0 0 14px;padding-left:20px;max-width:68ch}
+li{margin-bottom:6px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:10px 28px;margin:0;padding:22px 24px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+dt{color:var(--muted);font-size:15px}
+dd{margin:0;overflow-wrap:anywhere}
+.item{padding:24px 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:0;padding-top:0}
+.item .src{color:var(--muted);font-size:14px;margin:0 0 10px}
+.slots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.slot{border:1px dashed var(--jade);border-radius:10px;padding:12px 14px;font-size:14px;color:var(--muted);background:var(--surface)}
+.slot b{display:block;color:var(--ink);font-weight:500;margin-bottom:2px}
+.proc{margin-top:12px}.proc h4{font-size:15px;font-weight:600;margin:0 0 6px}.proc p,.proc li{font-size:15px}
+.prod{margin-top:12px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+.prod summary{cursor:pointer;font-size:15px;font-weight:600;color:var(--deep)}
+.prod summary:focus-visible{outline:2px solid var(--deep);outline-offset:3px;border-radius:4px}
+.prod[open] summary{margin-bottom:10px}
+.prod p,.prod li,.prod td,.prod th{font-size:14px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:480px}
+th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:500}
+@media print{.prod::details-content{content-visibility:visible;display:block}}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:14px}
+footer .wrap p{margin:0 0 4px}
+@media (max-width:620px){dl{grid-template-columns:1fr;gap:2px}dt{margin-top:10px}dt:first-child{margin-top:0}.slots{grid-template-columns:1fr}.hero{padding:44px 0 36px}}
+@media print{header.top nav{display:none}.view[hidden]{display:block}.hero{background:none}.item{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<span class="brand">Ngô Hồng Quân</span>
+<nav aria-label="Các trang">
+<a href="#gioi-thieu">Giới thiệu</a>
+<a href="#du-an">Dự án</a>
+<a href="#tong-ket">Tổng kết</a>
+</nav>
+</div></header>
+
+<main>
+<section id="gioi-thieu" class="view">
+<div class="hero"><div class="wrap">
+<h1>Ngô Hồng Quân</h1>
+<p>Sinh viên ngành Lịch sử, Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Hà Nội.</p>
+</div></div>
+<div class="wrap">
+<h2>Thông tin cá nhân</h2>
+<dl>
+<dt>Họ và tên</dt><dd>Ngô Hồng Quân</dd>
+<dt>MSSV</dt><dd>25030903</dd>
+<dt>Lớp / Khóa</dt><dd>K70 Lịch sử, QH-2025-X</dd>
+<dt>Trường / Khoa</dt><dd>Trường Đại học Khoa học Xã hội và Nhân văn, ĐHQGHN / Khoa Lịch sử và Văn hóa</dd>
+<dt>Ngành học</dt><dd>Lịch sử</dd>
+<dt>Email</dt><dd><a href="mailto:07quanquan@gmail.com">07quanquan@gmail.com</a></dd>
+<dt>Sở thích</dt><dd>Đọc sách, nghe nhạc</dd>
+</dl>
+
+<h2>Mục tiêu học tập và định hướng phát triển</h2>
+<p>Tôi đặt mục tiêu xây dựng nền tảng kiến thức lịch sử vững chắc, kết hợp với kỹ năng nghiên cứu và tiếng Anh phục vụ học thuật, chuyên môn. Bên cạnh đó, tôi phát triển kỹ năng mềm thông qua hoạt động tình nguyện cộng đồng và ứng dụng công nghệ để sáng tạo nội dung số.</p>
+<p>Về dài hạn, tôi hướng tới một trong ba con đường:</p>
+<ul>
+<li>Giảng viên hoặc nhà nghiên cứu lịch sử</li>
+<li>Hướng dẫn viên di sản văn hóa</li>
+<li>Nhà sáng tạo nội dung lịch sử chuyên nghiệp</li>
+</ul>
+
+<h2>Mục tiêu của Portfolio này</h2>
+<ul>
+<li>Thể hiện các kỹ năng số đã học trong môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo.</li>
+<li>Lưu trữ sản phẩm cá nhân để dễ dàng truy cập và chia sẻ.</li>
+<li>Làm nền tảng giới thiệu năng lực của tôi trong học tập và nghiên cứu sau này.</li>
+</ul>
+</div>
+</section>
+
+<section id="du-an" class="view" hidden>
+<div class="hero"><div class="wrap">
+<h1>Dự án</h1>
+<p>Sáu bài tập của môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo, mỗi bài gồm mục tiêu, quá trình thực hiện và sản phẩm đính kèm.</p>
+</div></div>
+<div class="wrap">
+
+<div class="item">
+<h3>Bài 1: Thao tác cơ bản với tệp tin và thư mục</h3>
+<p class="src">Chủ đề: Máy tính và các thiết bị ngoại vi</p>
+<p><b>Mục tiêu.</b> Thiết lập cấu trúc thư mục tối ưu và quy tắc đặt tên tệp cho việc học, kèm ảnh chụp minh họa.</p>
+<div class="proc"><h4>Quá trình thực hiện</h4><p>Tôi thực hành 12 bước trên File Explorer: tạo thư mục ThucHanh_hotensinhvien, tạo và đổi tên tệp, tạo thư mục con TaiLieu, sao chép, di chuyển, xóa, xóa vĩnh viễn và khôi phục tệp từ Thùng rác.</p></div>
+<details class="prod"><summary>Sản phẩm: báo cáo kết quả thực hành</summary><ol><li>Mở File Explorer (Windows + E) và vào thư mục làm việc.</li><li>Vào This PC, chọn ổ không phải ổ hệ thống hoặc thư mục Documents.</li><li>Tạo thư mục ThucHanh_hotensinhvien.</li><li>Mở thư mục vừa tạo.</li><li>Tạo tệp GhiChu.txt.</li><li>Đổi tên thành GhiChuQuanTrong.txt.</li><li>Tạo thư mục con TaiLieu.</li><li>Sao chép tệp vào TaiLieu (Copy và Paste).</li><li>Di chuyển tệp DiChuyen.txt vào TaiLieu (Cut và Paste).</li><li>Xóa tệp, tệp chuyển vào Recycle Bin.</li><li>Xóa vĩnh viễn bằng Shift + Delete.</li><li>Khôi phục tệp từ Recycle Bin (Restore).</li></ol></details>
+<details class="prod"><summary>Sản phẩm: cấu trúc thư mục và quy tắc đặt tên</summary><p>Tôi áp dụng các thao tác trên để tổ chức thư mục Google Drive của dự án nhóm theo cấu trúc ba cấp:</p><ul><li>N28_QHX4_DU_AN_TRUYEN_THONG (thư mục gốc)<ul><li>01_TaiLieuNghienCuu_Data: số liệu khảo sát và tài liệu tham khảo</li><li>02_KichBan_Draft: bản nháp kịch bản của từng thành viên</li><li>03_AnPham_ThietKe: thiết kế Canva, hình minh họa, video dựng thô</li><li>04_BaoCaoHoanChinh: báo cáo chiến lược hoàn chỉnh</li></ul></li></ul><p><b>Quy tắc đặt tên và lý do thiết kế</b></p><ul><li>Tên viết tiếng Việt không dấu, viết liền và viết hoa chữ cái đầu mỗi từ (TaiLieu, GhiChuQuanTrong), để tránh lỗi font và lỗi đường dẫn khi chia sẻ tệp.</li><li>Tệp theo mẫu [MãNhóm]_[TênNộiDung]_[TácGiả], ví dụ N28_TruyenThong_KichBanTikTok_V1.docx, để nhìn tên là biết tệp thuộc nhóm nào, nói về gì và ai làm.</li><li>Thư mục đánh số 01_, 02_ theo thứ tự quy trình làm việc, để luôn tự xếp đúng thứ tự từ nghiên cứu đến báo cáo.</li><li>Bản nháp có hậu tố phiên bản (V1, V2), để không ghi đè và dễ quay lại bản cũ.</li></ul></details>
+</div>
+
+<div class="item">
+<h3>Bài 2: Tìm kiếm và đánh giá thông tin học thuật</h3>
+<p class="src">Chủ đề: Khai thác dữ liệu và thông tin</p>
+<p><b>Mục tiêu.</b> Tìm nguồn học thuật bằng các toán tử tìm kiếm nâng cao và đánh giá độ tin cậy của nguồn bằng bảng tiêu chí.</p>
+<div class="proc"><h4>Quá trình thực hiện</h4><p>Đề tài: hệ thống vũ khí, kỹ thuật quân sự và tác chiến của Đàng Ngoài và Đàng Trong thời Trịnh - Nguyễn phân tranh (1627–1672). Tôi tìm trong bốn loại nguồn: cơ sở dữ liệu học thuật, tạp chí chuyên ngành, sách chuyên khảo cùng tư liệu phương Tây, và nguồn mở uy tín. Kết quả là 12 tài liệu, trong đó có 6 bài báo khoa học, trình bày theo chuẩn Harvard và đánh giá theo bốn tiêu chí: tác giả, cơ quan xuất bản, phương pháp, tính cập nhật và trích dẫn.</p></div>
+<details class="prod"><summary>Sản phẩm: bảng đánh giá độ tin cậy nguồn</summary><div class="tbl"><table><thead><tr><th>Tài liệu</th><th>Loại nguồn</th><th>Xếp hạng</th></tr></thead><tbody><tr><td>Hổ trướng khu cơ (Đào Duy Từ)</td><td>Sách, sử liệu gốc</td><td>Xuất sắc (Mức 4)</td></tr><tr><td>Lịch sử quân sự Việt Nam, tập 4 (Phạm K.V. chủ biên)</td><td>Sách chuyên khảo</td><td>Xuất sắc (Mức 4)</td></tr><tr><td>Lịch sử vương quốc Đàng Ngoài (A. de Rhodes)</td><td>Ghi chép lịch sử</td><td>Tốt (Mức 3)</td></tr><tr><td>Kỹ thuật quân sự và nghệ thuật đúc súng (Nguyễn H.T.)</td><td>Bài báo khoa học</td><td>Xuất sắc (Mức 4)</td></tr><tr><td>Thủy quân và chiến thuyền Đàng Trong - Đàng Ngoài (Trần V.G.)</td><td>Bài báo khoa học</td><td>Tốt (Mức 3)</td></tr><tr><td>Vũ khí cầm tay và hỏa khí của quân đội các chúa Nguyễn (Nguyễn S.C.)</td><td>Bài báo khoa học</td><td>Tốt (Mức 3)</td></tr><tr><td>Nguồn mở trên Internet (Bảo tàng Lịch sử, Viện Sử học)</td><td>Nguồn mở</td><td>Trung bình (Mức 2)</td></tr></tbody></table></div></details>
+</div>
+
+<div class="item">
+<h3>Bài 3: Viết prompt hiệu quả cho các tác vụ học tập</h3>
+<p class="src">Chủ đề: Tổng quan về trí tuệ nhân tạo</p>
+<p><b>Mục tiêu.</b> So sánh prompt ban đầu với prompt đã cải tiến, cùng kết quả AI trả về ở mỗi phiên bản.</p>
+<div class="proc"><h4>Quá trình thực hiện</h4><p>Tôi dùng ChatGPT (GPT-4o) cho ba tác vụ học tập: tóm tắt Tuyên ngôn Độc lập (1945), giải thích quan hệ giữa cơ sở hạ tầng và kiến trúc thượng tầng, và tạo bộ câu hỏi ôn tập về Cách mạng công nghiệp lần thứ nhất. Mỗi tác vụ có ba phiên bản prompt: cơ bản, cải tiến (có ngữ cảnh và yêu cầu rõ) và nâng cao (vai trò, chuỗi tư duy, ví dụ mẫu, ràng buộc phủ định). Báo cáo so sánh kết quả, phân tích các cơ chế tác động và rút ra 5 nguyên tắc cùng 4 mẹo viết prompt.</p></div>
+<details class="prod"><summary>Sản phẩm: so sánh prompt cho tác vụ tóm tắt</summary><p><b>Prompt cơ bản.</b> “Hãy tóm tắt bản Tuyên ngôn Độc lập năm 1945 của Chủ tịch Hồ Chí Minh.”</p><p><b>Prompt cải tiến.</b> Thêm mục đích ôn tập môn Lịch sử Việt Nam hiện đại, giới hạn khoảng 250 từ, chia ba phần (cơ sở pháp lý, cơ sở thực tiễn, lời tuyên bố độc lập), dùng gạch đầu dòng và văn phong học thuật.</p><p><b>Prompt nâng cao.</b> Đặt vai giáo sư Sử học và Luật học quốc tế, yêu cầu phân tích theo ba bước, trình bày bằng bảng ba cột theo mẫu, giới hạn 400 từ và cấm suy diễn ngoài văn kiện gốc.</p></details>
+<details class="prod"><summary>Sản phẩm: so sánh kết quả cho tác vụ giải thích khái niệm và tạo câu hỏi ôn tập</summary><div class="tbl"><table><thead><tr><th>Prompt</th><th>Giải thích cơ sở hạ tầng và kiến trúc thượng tầng</th><th>Câu hỏi ôn tập Cách mạng công nghiệp lần I</th></tr></thead><tbody><tr><td>Cơ bản</td><td>Lặp lại định nghĩa giáo trình, không cảnh báo nhầm với đường sá, cầu cống, ví dụ sơ sài.</td><td>5 câu trắc nghiệm đều ở mức nhớ máy móc, phương án nhiễu lỏng lẻo, không giải thích.</td></tr><tr><td>Cải tiến</td><td>Chia 4 mục, lời giảng thân thiện, có lưu ý phân biệt thuật ngữ và ví dụ kinh tế nhiều thành phần, nhưng còn liệt kê phẳng.</td><td>Có câu hỏi về nguyên nhân và hệ quả, kèm 1–2 dòng giải thích nhưng chưa nói vì sao các phương án còn lại sai.</td></tr><tr><td>Nâng cao</td><td>Theo 4 bước Feynman, mở bằng hộp “Bẫy thuật ngữ”, dùng ẩn dụ bộ rễ kinh tế và tán cây thể chế, liên hệ việc xóa bao cấp năm 1986 với Luật Doanh nghiệp và Hiến pháp.</td><td>5 câu gắn nhãn Hiểu, Phân tích, Đánh giá theo thang Bloom, phương án nhiễu có tính đánh lừa, giải thích lý do đúng và sai của cả bốn phương án.</td></tr></tbody></table></div></details>
+</div>
+
+<div class="item">
+<h3>Bài 4: Công cụ hợp tác trực tuyến cho dự án nhóm</h3>
+<p class="src">Chủ đề: Giao tiếp và hợp tác trong môi trường số</p>
+<p><b>Mục tiêu.</b> Minh chứng việc dùng công cụ quản lý dự án nhóm và cách phối hợp làm việc trực tuyến.</p>
+<div class="proc"><h4>Quá trình thực hiện</h4><p>Nhóm 28 làm chiến lược truyền thông mạng xã hội cho dự án gây quỹ “Sách cho em”, tôi là nhóm trưởng của nhóm năm người. Tôi thiết lập bốn nhóm công cụ và ghi lại minh chứng sau một tuần triển khai: hoàn thành 4 nhiệm vụ trên Trello và cập nhật thẻ việc 4 lần mỗi tuần; hơn 20 lần chỉnh sửa trên Google Docs với khoảng 1.300 từ và 14 bình luận; hơn 28 lượt thảo luận trên Zalo; cây thư mục ba cấp trên Google Drive. Báo cáo cũng phân tích ba thách thức: bất đồng hướng sáng tạo, trùng lặp hoặc ghi đè nội dung, và ùn ứ công việc cuối tuần.</p></div>
+<details class="prod"><summary>Sản phẩm: hệ thống công cụ của nhóm</summary><div class="tbl"><table><thead><tr><th>Công cụ</th><th>Vai trò</th></tr></thead><tbody><tr><td>Trello</td><td>Bảng Kanban năm cột (Ý tưởng, Cần làm, Đang làm, Kiểm duyệt, Hoàn thành), nhãn màu theo kênh và deadline từng thẻ</td></tr><tr><td>Google Docs</td><td>Soạn chiến lược và kịch bản cùng lúc, góp ý bằng chế độ gợi ý và bình luận</td></tr><tr><td>Google Drive</td><td>Lưu tệp tập trung, quy ước đặt tên thống nhất, phân quyền chỉnh sửa cho cả nhóm</td></tr><tr><td>Zalo và Zoom</td><td>Trao đổi hằng ngày, duyệt nhanh mẫu thiết kế, họp trực tuyến</td></tr></tbody></table></div></details>
+</div>
+
+<div class="item">
+<h3>Bài 5: Sử dụng AI tạo sinh hỗ trợ sáng tạo nội dung</h3>
+<p class="src">Chủ đề: Sáng tạo nội dung số</p>
+<p><b>Mục tiêu.</b> Hoàn thiện một sản phẩm nội dung số (hình ảnh, video hoặc bài viết) có sự hỗ trợ của AI và mô tả quy trình làm ra nó.</p>
+<div class="proc"><h4>Quá trình thực hiện</h4><p>Tôi thiết kế infographic dọc (800×2000 px) “Dấu chân người thanh niên Nguyễn Tất Thành trên hành trình vạn dặm (1911–1920)” với ba công cụ: Gemini để lập dàn ý và tóm tắt mốc thời gian, công cụ tạo ảnh AI cho hình minh họa Bến Nhà Rồng, và Canva AI để dựng bố cục. Tôi viết lại prompt hai lần, đối chiếu mốc thời gian với giáo trình Lịch sử Đảng Cộng sản Việt Nam và bổ sung chi tiết Bản yêu sách của nhân dân An Nam gửi Hội nghị Versailles (6/1919) mà AI đã lược bớt. Trong sản phẩm cuối, khoảng 35% đến từ AI và khoảng 65% là biên tập cá nhân.</p></div>
+<details class="prod"><summary>Sản phẩm: năm cột mốc trong infographic</summary><ol><li>Bến Nhà Rồng, 1911</li><li>Hoa Kỳ, 1912</li><li>Anh, 1913–1917</li><li>Pháp, 1917–1919</li><li>Đại hội Tua, 1920</li></ol></details>
+</div>
+
+<div class="item">
+<h3>Bài 6: Sử dụng AI có trách nhiệm trong học tập và nghiên cứu</h3>
+<p class="src">Chủ đề: An toàn và liêm chính học thuật trong môi trường số</p>
+<p><b>Mục tiêu.</b> Xây dựng bộ nguyên tắc cá nhân (5 đến 7 điều) về sử dụng AI có trách nhiệm, dựa trên các nghiên cứu đã tìm hiểu.</p>
+<div class="proc"><h4>Quá trình thực hiện</h4><p>Tôi tìm hiểu định hướng của ĐHQGHN về dùng AI trong học thuật, rồi thực hành với Gemini để lập đề cương tiểu luận về tác động của chuyển đổi số đến bảo tồn di sản văn hóa. Tôi loại bỏ số liệu AI không có nguồn, tự bổ sung phần phân tích rủi ro thương mại hóa di sản, và ghi tuyên bố sử dụng AI ở cuối bài. Từ ba vấn đề đạo đức đã phân tích, tôi xây dựng 6 nguyên tắc cá nhân và một infographic một trang.</p></div>
+<details class="prod"><summary>Sản phẩm: 6 nguyên tắc dùng AI có trách nhiệm</summary><ol><li><b>Tư duy trước, công cụ sau.</b> Tự đọc và phác thảo ý tưởng trước khi mở AI.</li><li><b>Không sao chép nguyên văn.</b> Diễn đạt lại gợi ý của AI bằng lập luận của mình.</li><li><b>Kiểm chứng chéo 100%.</b> Đối chiếu mọi thông tin AI đưa ra với giáo trình và cơ sở dữ liệu uy tín.</li><li><b>Công khai và minh bạch.</b> Ghi tuyên bố sử dụng AI ở cuối bài.</li><li><b>Bảo mật dữ liệu và bản quyền.</b> Không tải lên tài liệu chưa công bố hoặc có bản quyền hạn chế.</li><li><b>AI là người phản biện.</b> Dùng AI tìm lỗ hổng lập luận thay vì viết hộ.</li></ol></details>
+</div>
+
+</div>
+</section>
+
+<section id="tong-ket" class="view" hidden>
+<div class="hero"><div class="wrap">
+<h1>Tổng kết</h1>
+<p>Nhìn lại quá trình xây dựng Portfolio và những gì tôi mang theo sau môn học.</p>
+</div></div>
+<div class="wrap">
+<h2>Trải nghiệm và cảm nhận</h2>
+<p>Làm Portfolio giúp tôi nhìn lại cả học phần như một quy trình liền mạch: sắp xếp tệp, tìm và đánh giá nguồn, viết prompt, làm việc nhóm trực tuyến, sáng tạo nội dung và dùng AI có trách nhiệm. Với một sinh viên Lịch sử, các kỹ năng này gắn trực tiếp với việc tìm sử liệu, kiểm chứng nguồn và trình bày kết quả nghiên cứu.</p>
+
+<h2>Kiến thức và kỹ năng quan trọng nhất</h2>
+<ul>
+<li>Tổ chức tệp và thư mục có hệ thống để quản lý tài liệu học tập lâu dài.</li>
+<li>Dùng toán tử tìm kiếm nâng cao và tiêu chí đánh giá để chọn nguồn học thuật đáng tin cậy.</li>
+<li>Viết prompt rõ vai trò, bối cảnh, yêu cầu và so sánh kết quả giữa các phiên bản.</li>
+<li>Phối hợp nhóm bằng công cụ quản lý dự án trực tuyến.</li>
+<li>Dùng AI tạo sinh để hỗ trợ sáng tạo nội dung số.</li>
+<li>Giữ liêm chính học thuật khi dùng AI: kiểm chứng, dẫn nguồn và nói rõ phần AI hỗ trợ.</li>
+</ul>
+
+<h2>Điều tâm đắc và thách thức</h2>
+<p>Điều tôi tâm đắc nhất là cách đánh giá nguồn tin và viết prompt có kiểm soát: AI chỉ hỗ trợ, còn việc kiểm chứng và dẫn nguồn vẫn thuộc về người nghiên cứu.</p>
+<p>Thách thức lớn nhất là giữ sản phẩm nhất quán, có minh chứng đầy đủ cho từng bài, đồng thời tách bạch phần tôi tự làm với phần AI hỗ trợ.</p>
+
+<h2>Áp dụng trong tương lai</h2>
+<p>Tôi sẽ dùng các kỹ năng này khi làm niên luận, đọc và đối chiếu sử liệu, học tiếng Anh học thuật và tạo nội dung lịch sử số, đúng với định hướng nghiên cứu, giảng dạy hoặc sáng tạo nội dung về di sản văn hóa.</p>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<p>Ngô Hồng Quân, MSSV 25030903, K70 Lịch sử, Trường Đại học Khoa học Xã hội và Nhân văn, ĐHQGHN</p>
+<p>Portfolio môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo</p>
+</div></footer>
+
+<script>
+(function(){
+var ids=['gioi-thieu','du-an','tong-ket'];
+var views=document.querySelectorAll('.view');
+var links=document.querySelectorAll('nav a');
+function show(){
+var h=(location.hash||'').slice(1);
+var id=ids.indexOf(h)>-1?h:ids[0];
+views.forEach(function(v){v.hidden=v.id!==id});
+links.forEach(function(a){
+if(a.getAttribute('href')==='#'+id){a.setAttribute('aria-current','page')}else{a.removeAttribute('aria-current')}
+});
+window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',show);
+show();
+})();
+</script>
+</body>
+</html>
